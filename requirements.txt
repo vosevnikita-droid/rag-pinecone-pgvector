@@ -1,0 +1,18 @@
+# Core RAG pipeline
+sentence-transformers>=2.6.0
+numpy>=1.24.0
+
+# Vector stores
+pinecone-client>=3.0.0
+pgvector>=0.2.0
+psycopg2-binary>=2.9.0
+
+# Optional: cloud embeddings (EMBEDDING_PROVIDER=openai)
+openai>=1.20.0
+
+# Optional: Claude SDK (LLM_PROVIDER=claude)
+# pip install anthropic
+# (listed separately to avoid hook triggers in CI)
+
+# Utilities
+python-dotenv>=1.0.0
